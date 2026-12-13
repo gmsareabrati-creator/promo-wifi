@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo WiFi Home &amp; Paket Internet</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(145deg, #0b192c 0%, #132c4e 55%, #0e3b6e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 20px 14px;
+            box-sizing: border-box;
+        }
+        .container {
+            max-width: 440px;
+            margin: 0 auto;
+            background: rgba(15, 23, 42, 0.94);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 16px;
+            padding: 20px 18px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.38);
+            box-sizing: border-box;
+        }
+        @keyframes promoBlink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.82; }
+        }
+        .promo-banner {
+            background: linear-gradient(135deg, #b45309 0%, #d97706 50%, #0284c7 100%);
+            border: 1.5px solid #fde047;
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+            margin-bottom: 18px;
+            animation: promoBlink 1.4s infinite ease-in-out;
+        }
+        .promo-pill {
+            display: inline-block;
+            background: #fef08a;
+            color: #78350f;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 999px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+        .promo-title {
+            margin: 0;
+            font-size: 17px;
+            font-weight: 800;
+            color: #fef08a;
+            line-height: 1.35;
+        }
+        .promo-sub {
+            margin: 6px 0 0;
+            font-size: 12.5px;
+            color: #f8fafc;
+            line-height: 1.45;
+        }
+        .section-title {
+            margin: 0 0 10px;
+            font-size: 15px;
+            font-weight: 700;
+            color: #f8fafc;
+        }
+        .paket-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: #1e293b;
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            border-radius: 11px;
+            padding: 12px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        .paket-item input[type="radio"] {
+            transform: scale(1.2);
+            accent-color: #38bdf8;
+        }
+        .paket-info {
+            flex: 1;
+        }
+        .paket-name {
+            font-size: 14px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+        .paket-desc {
+            font-size: 12px;
+            color: #cbd5e1;
+            margin-top: 2px;
+        }
+        .paket-harga {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: #fde047;
+            white-space: nowrap;
+        }
+        .field-group {
+            margin: 14px 0;
+        }
+        .field-label {
+            display: block;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #e2e8f0;
+            margin-bottom: 6px;
+        }
+        .field-input {
+            width: 100%;
+            padding: 11px 12px;
+            border-radius: 9px;
+            border: 1px solid #cbd5e1;
+            background: #ffffff;
+            color: #0f172a;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        .btn-wa {
+            display: block;
+            width: 100%;
+            padding: 13px 14px;
+            border: none;
+            border-radius: 10px;
+            background: #16a34a;
+            color: #ffffff;
+            font-size: 14.5px;
+            font-weight: 800;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+            box-sizing: border-box;
+        }
+        .btn-wa:hover {
+            background: #15803d;
+        }
+        .btn-direct {
+            display: block;
+            width: 100%;
+            margin-top: 9px;
+            padding: 11px 14px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 700;
+            text-align: center;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+        .footer-note {
+            margin-top: 14px;
+            text-align: center;
+            font-size: 11.5px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="promo-banner">
+            <div class="promo-pill">Promo Spesial</div>
+            <h1 class="promo-title">PEMASANGAN WIFI HOME GRATIS!<br>Bulanan Hemat Menyesuaikan Kebutuhan</h1>
+            <p class="promo-sub">Pilih paket di bawah lalu langsung terhubung ke WhatsApp admin untuk info atau pemesanan.</p>
+        </div>
+
+        <h2 class="section-title">Pilih Paket / Layanan</h2>
+
+        <label class="paket-item">
+            <input type="radio" name="paket" value="WiFi Home (Pemasangan Gratis & Bulanan Hemat)" data-harga="Menyesuaikan Kebutuhan" checked>
+            <div class="paket-info">
+                <div class="paket-name">Pasang WiFi Home</div>
+                <div class="paket-desc">Gratis biaya pemasangan, bulanan hemat</div>
+            </div>
+            <div class="paket-harga">Gratis Pasang</div>
+        </label>
+
+        <label class="paket-item">
+            <input type="radio" name="paket" value="Voucher Harian" data-harga="Rp 3.000">
+            <div class="paket-info">
+                <div class="paket-name">Voucher Harian</div>
+                <div class="paket-desc">Akses internet harian</div>
+            </div>
+            <div class="paket-harga">Rp 3.000</div>
+        </label>
+
+        <label class="paket-item">
+            <input type="radio" name="paket" value="Voucher Mingguan" data-harga="Rp 15.000">
+            <div class="paket-info">
+                <div class="paket-name">Voucher Mingguan</div>
+                <div class="paket-desc">Akses internet mingguan</div>
+            </div>
+            <div class="paket-harga">Rp 15.000</div>
+        </label>
+
+        <label class="paket-item">
+            <input type="radio" name="paket" value="Voucher Bulanan" data-harga="Rp 45.000">
+            <div class="paket-info">
+                <div class="paket-name">Voucher Bulanan</div>
+                <div class="paket-desc">Akses internet bulanan</div>
+            </div>
+            <div class="paket-harga">Rp 45.000</div>
+        </label>
+
+        <div class="field-group">
+            <label class="field-label" for="nama-pelanggan">Nama / Alamat Singkat (Opsional)</label>
+            <input type="text" id="nama-pelanggan" class="field-input" placeholder="Contoh: Budi - Desa / Rt / Rw">
+        </div>
+
+        <div class="field-group">
+            <label class="field-label" for="wa-pelanggan">Nomor WhatsApp Anda</label>
+            <input type="tel" id="wa-pelanggan" class="field-input" placeholder="Contoh: 081234567890">
+        </div>
+
+        <button type="button" class="btn-wa" onclick="kirimKeWa()">Lanjut ke WhatsApp Admin (088806023972)</button>
+
+        <a id="wa-langsung" href="https://wa.me/6288806023972?text=Halo%20Admin%2C%20saya%20lihat%20promo%20di%20Facebook%20dan%20ingin%20tanya%20paket%20WiFi." target="_blank" rel="noopener" class="btn-direct">Chat Langsung Tanpa Isi Form</a>
+
+        <div class="footer-note">Admin WhatsApp: 088806023972</div>
+    </div>
+
+    <script>
+        const ADMIN_WA = "6288806023972";
+
+        function kirimKeWa() {
+            const terpilih = document.querySelector('input[name="paket"]:checked');
+            const paket = terpilih ? terpilih.value : "Paket WiFi";
+            const harga = terpilih ? terpilih.getAttribute("data-harga") : "-";
+            const nama = document.getElementById("nama-pelanggan").value.trim();
+            const waUser = document.getElementById("wa-pelanggan").value.trim();
+
+            let pesan =
+                "Halo Admin, saya melihat promo di Facebook dan ingin memilih paket berikut:\n\n" +
+                "• Paket: " + paket + "\n" +
+                "• Tarif/Info: " + harga;
+
+            if (nama) {
+                pesan += "\n• Nama/Lokasi: " + nama;
+            }
+            if (waUser) {
+                pesan += "\n• No. WA Pelanggan: " + waUser;
+            }
+
+            pesan += "\n\nMohon informasi lanjutannya, terima kasih.";
+
+            const url = "https://wa.me/" + ADMIN_WA + "?text=" + encodeURIComponent(pesan);
+            window.open(url, "_blank", "noopener");
+        }
+    </script>
+</body>
+
+</html>
